@@ -1,0 +1,31 @@
+# build outputs / generated per-target configuration
+/build/
+/src/generated_target_config.h
+/scripts/__pycache__/
+__pycache__/
+*.pyc
+
+# kernel module build artifacts
+*.ko
+*.ko.sh
+*.test.ko
+*.test.ko.raw
+*.o
+*.o.d
+.*.cmd
+*.mod
+*.mod.c
+*.mod.o
+Module.symvers
+modules.order
+modules.builtin
+modules.builtin.modinfo
+.tmp_versions/
+*.order
+*.symvers
+
+# editor / temp
+*.swp
+*.tmp
+*.log
+!tests/qemu/ref/*.ko
